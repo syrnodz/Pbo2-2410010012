@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="id.ac.uniska.pbo2.siperpus.view.PanelBuku">
+  <grid id="27dc6" binding="rootPanel" layout-manager="BorderLayout" hgap="0" vgap="8">
+    <constraints>
+      <xy x="20" y="20" width="600" height="400"/>
+    </constraints>
+    <properties/>
+    <border type="empty">
+      <size top="12" left="12" bottom="12" right="12"/>
+    </border>
+    <children>
+      <grid id="a1b2c" binding="atasPanel" layout-manager="BorderLayout" hgap="0" vgap="0">
+        <constraints border-constraint="North"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <grid id="d3e4f" binding="tombolPanel" layout-manager="FlowLayout" hgap="8" vgap="0" flow-align="0">
+            <constraints border-constraint="West"/>
+            <properties/>
+            <border type="none"/>
+            <children>
+              <component id="11111" class="javax.swing.JButton" binding="tambahButton">
+                <constraints/>
+                <properties>
+                  <text value="Tambah"/>
+                </properties>
+              </component>
+              <component id="22222" class="javax.swing.JButton" binding="ubahButton">
+                <constraints/>
+                <properties>
+                  <text value="Ubah"/>
+                </properties>
+              </component>
+              <component id="33333" class="javax.swing.JButton" binding="hapusButton">
+                <constraints/>
+                <properties>
+                  <text value="Hapus"/>
+                </properties>
+              </component>
+            </children>
+          </grid>
+          <grid id="g5h6i" binding="cariPanel" layout-manager="FlowLayout" hgap="8" vgap="0" flow-align="2">
+            <constraints border-constraint="East"/>
+            <properties/>
+            <border type="none"/>
+            <children>
+              <component id="44444" class="javax.swing.JTextField" binding="cariField">
+                <constraints/>
+                <properties>
+                  <columns value="18"/>
+                </properties>
+              </component>
+              <component id="55555" class="javax.swing.JButton" binding="cariButton">
+                <constraints/>
+                <properties>
+                  <text value="Cari"/>
+                </properties>
+              </component>
+            </children>
+          </grid>
+        </children>
+      </grid>
+      <scrollpane id="j7k8l" binding="tabelScroll">
+        <constraints border-constraint="Center"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="66666" class="javax.swing.JTable" binding="bukuTable">
+            <constraints/>
+            <properties/>
+          </component>
+        </children>
+      </scrollpane>
+      <component id="77777" class="javax.swing.JLabel" binding="statusLabel">
+        <constraints border-constraint="South"/>
+        <properties>
+          <text value=" "/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>
