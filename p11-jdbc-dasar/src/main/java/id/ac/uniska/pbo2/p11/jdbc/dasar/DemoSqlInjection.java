@@ -18,13 +18,14 @@ public class DemoSqlInjection {
                 + (loginAman(username, password) ? "BERHASIL" : "ditolak"));
     }
 
-    /** Jangan ditiru: input pengguna digabung langsung ke dalam teks SQL. */
+    // saran dari ai/llm menambahkan file simulasi sql injection
+    // Simulasi login rentan sql Injection  penggabungan String langsung
     static boolean loginTidakAman(String username, String password) throws SQLException {
         String sql = "SELECT COUNT(*) FROM pengguna WHERE username = '" + username
                 + "' AND password_hash = SHA2('" + password + "', 256)";
         System.out.println("SQL yang dikirim: " + sql);
 
-        try (Connection conn = KoneksiDatabase.buka();
+        try (Connection conn = KoneksiDatabase.buka(); // Membuka koneksi database otomatis tertutup setelah blok try selesai
              Statement st = conn.createStatement();
              ResultSet rs = st.executeQuery(sql)) {
             rs.next();
@@ -32,7 +33,7 @@ public class DemoSqlInjection {
         }
     }
 
-    /** Aman: nilai dikirim terpisah dari perintah SQL, sehingga tanda petik tidak berpengaruh. */
+    // verifikasi proses menggunakan method untuk menerima user dan passwd dan mengembalikan boolean jika benar maka berhasil, jika salah sebaliknya
     static boolean loginAman(String username, String password) throws SQLException {
         String sql = "SELECT COUNT(*) FROM pengguna WHERE username = ? "
                 + "AND password_hash = SHA2(?, 256)";
